@@ -1,6 +1,9 @@
-# Bhuvan Infra — Real Estate React Website
+﻿# Bhuvan Infra â€” Real Estate React Website
 
 Responsive villa-plot and infrastructure showcase website for **Bhuvan Infra**, built with **React**, **Vite 7**, **Tailwind CSS v4**, and **Framer Motion**.
+
+
+**Live Demo:** https://y-satishreddy.github.io/bhuvan-infra-react/
 
 ## Screenshots
 
@@ -10,9 +13,9 @@ Responsive villa-plot and infrastructure showcase website for **Bhuvan Infra**, 
 
 ## Routes & Pages
 
-- `/` — Home (`Home.jsx`): Hero banner, premium villa plots, expansive clubhouse, future-ready locale, and curated amenities & infrastructure
-- `/about` — About Us (`AboutUs.jsx`)
-- `/contact-us` — Contact Us (`ContactUs.jsx`): Enquiry form with international phone input (`intl-tel-input` / `react-phone-input-2`)
+- `/` â€” Home (`Home.jsx`): Hero banner, premium villa plots, expansive clubhouse, future-ready locale, and curated amenities & infrastructure
+- `/about` â€” About Us (`AboutUs.jsx`)
+- `/contact-us` â€” Contact Us (`ContactUs.jsx`): Enquiry form with international phone input (`intl-tel-input` / `react-phone-input-2`)
 
 ## Tech Stack
 
@@ -24,8 +27,8 @@ Responsive villa-plot and infrastructure showcase website for **Bhuvan Infra**, 
 
 ```text
 src/
-├── components/   # Banner, Navbar, Footer, Projects, Clubhouse, Amenities, Contact Form
-└── pages/        # Home.jsx, AboutUs.jsx, ContactUs.jsx
+â”œâ”€â”€ components/   # Banner, Navbar, Footer, Projects, Clubhouse, Amenities, Contact Form
+â””â”€â”€ pages/        # Home.jsx, AboutUs.jsx, ContactUs.jsx
 ```
 
 ## Local Setup
